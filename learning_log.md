@@ -15,3 +15,5 @@ Progress:
 7) Compare training and validation results. At the largest training size, claim recall was 92.90% on training videos and 92.94% on validation videos. The close scores showed no clear sign of overfitting on recall. Both scores were still rising as I added more training videos.
 
 8) Look at individual mistakes to decide what to try next. I prepared a table with each missed claim's video ID, transcript, actual label, predicted label, claim score, likes, shares, comments, and account verification status. I can now review the examples and look for one pattern worth testing.
+
+9) cerating new and linked notebooks so the ideas are flowing rather then stack in one big notebook.
