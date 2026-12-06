@@ -1,0 +1,544 @@
+video_id,video_transcription_text,video_like_count,video_share_count,verified_status,video_comment_count,claim_score,predicted_label,actual_label
+6028042493,a friend reported someone discovered that humans will live on mars by 2035,4775.0,1771.0,not verified,26.0,0.2826417907629455,opinion,claim
+7640548534,a friend reported someone discovered that a dog’s sense of smell is much more powerful than a human's,4464.0,620.0,not verified,26.0,0.19639234049523313,opinion,claim
+2751606321,a colleague discovered an article claiming that sputnik was the first artificial satellite in space,2260.0,435.0,not verified,8.0,0.11387888887949538,opinion,claim
+3264724846,someone read  on a website a claim that the continental tectonic plates move at the same rate that fingernails grow,4823.0,1515.0,not verified,23.0,0.256923634900574,opinion,claim
+4224706587,i claimed an expert revealed that an octopus has three hearts,1686.0,205.0,not verified,2.0,0.092698131874131,opinion,claim
+4944999809,someone read  on an internet forum a claim that the oldest playable musical instruments were found in china,2946.0,1016.0,not verified,1.0,0.1406844172850582,opinion,claim
+3483765316,i learned  online that humans physically cannot hum while holding your nose,720.0,42.0,not verified,0.0,0.07533175083952537,opinion,claim
+3734763746,a colleague discovered on tv a claim that an average user spends 40% of their day on the internet,8800.0,237.0,not verified,30.0,0.2933096081267659,opinion,claim
+8870414389,a friend told me someone discovered that the scottish were the first people to fry chicken,12348.0,771.0,verified,36.0,0.16820243778394617,opinion,claim
+5211480439,someone read  in the media that the total number of multinational companies investing in green initiatives has increased by 35% since 2020,6835.0,1210.0,not verified,27.0,0.3027026122088362,opinion,claim
+4005417953,someone read  online a claim that the moon is moving away from the earth,4361.0,1524.0,not verified,3.0,0.20101223486466946,opinion,claim
+4409921889,a colleague learned  in a discussion board a claim that bees can fly higher than mount everest,7401.0,1490.0,not verified,11.0,0.29771910486174114,opinion,claim
+2093811960,i learned  from the media that a modern formula 1 racing car can drive upside down in a tunnel at 120mph,2388.0,64.0,not verified,1.0,0.09438878098921322,opinion,claim
+4355593737,a friend learned  in the media that alaska is the only u.s. state whose name can be typed on a single row on the american standard keyboard,5393.0,1713.0,not verified,24.0,0.28860892138279337,opinion,claim
+9723302884,a colleague learned  on a website that the dwarf planet pluto was named by an 11-year-old girl,47.0,2.0,not verified,0.0,0.06791335208782556,opinion,claim
+9427572028,i discovered a story claiming that the moon’s craters might be the coldest places in the solar system,990.0,147.0,not verified,1.0,0.0826809620537099,opinion,claim
+8856847434,someone read  in the news that most car horns honk in the key of f,5375.0,874.0,not verified,13.0,0.20581248151701736,opinion,claim
+4214480955,i learned  on a website that bangkok's full name has 163 letters,3633.0,1216.0,not verified,41.0,0.2416105262405842,opinion,claim
+7092186680,someone discovered on the radio a claim that the dwarf planet pluto was named by an 11-year-old girl,3774.0,145.0,not verified,3.0,0.12052463394613055,opinion,claim
+4537069930,someone learned  on a website a claim that the longest possible train journey in the world is from portugal to singapore,4269.0,277.0,not verified,15.0,0.1535880089948216,opinion,claim
+3120136170,the news mentioned someone revealed that a dog’s sense of smell is much more powerful than a human's,2511.0,787.0,not verified,6.0,0.12943172775713385,opinion,claim
+9300728621,i learned  in a discussion board that canned pumpkins do not contain actual pumpkins,3361.0,1172.0,not verified,12.0,0.17565338144287068,opinion,claim
+3118138828,a colleague learned  online a claim that the longest possible train journey in the world is from portugal to singapore,1959.0,341.0,not verified,9.0,0.10831948158942761,opinion,claim
+1715798880,i read  online a claim that microbes from the sahara desert help feed the amazon rainforest,6095.0,1856.0,not verified,10.0,0.2824177675419237,opinion,claim
+6062341758,i read  on an internet forum a claim that there are 366 dimples on a regulation golf ball,108.0,34.0,not verified,0.0,0.06885302039488583,opinion,claim
+7880382364,"someone read  online a claim that one type of parrot, kea parrots, laugh together when they're in a good mood",2599.0,905.0,not verified,3.0,0.13217601031127646,opinion,claim
+8081585940,a friend read  on social media that the dwarf planet pluto was named by an 11-year-old girl,841.0,172.0,not verified,2.0,0.08275294539045797,opinion,claim
+7406356394,i learned  from the news a claim that it would take less than a month to get to the moon by car at 60mph,2283.0,720.0,not verified,13.0,0.13574061881392252,opinion,claim
+2785645374,a colleague discovered on the news a claim that leeches were historically used to predict the weather,9367.0,2.0,verified,2.0,0.05993178532029575,opinion,claim
+7960924468,someone discovered a report claiming that a man once set a record by putting on over 260 t-shirts,6162.0,1164.0,not verified,0.0,0.21410681821882316,opinion,claim
+5697311254,i read  on a website a claim that typing keyboards were previously arranged alphabetically,7096.0,2033.0,not verified,12.0,0.3365683220784357,opinion,claim
+7383731839,someone learned  on an internet forum that baby octopuses are the size of a flea,2253.0,490.0,not verified,17.0,0.12888644891605605,opinion,claim
+8033304435,a colleague read  on an internet forum a claim that the most watched summer olympics event for the past 20 years has been gymnastics,4496.0,676.0,not verified,23.0,0.19179812798381102,opinion,claim
+9810444791,a colleague discovered on the radio that damascus is the oldest continuously inhabited city in the world,2701.0,334.0,not verified,5.0,0.11448206943451023,opinion,claim
+2675430150,a friend shared with a friend that mice typically only live for 6 months in the wild,2670.0,16.0,not verified,7.0,0.10457734551745179,opinion,claim
+3266768979,i read  in the media a claim that 20% of the world's oxygen is produced in the amazon jungles,2277.0,228.0,not verified,0.0,0.0972708034072648,opinion,claim
+9848046560,someone discovered on the news that outerspace partly smells like diesel fuel and barbeque,1040.0,123.0,not verified,7.0,0.08600517838408472,opinion,claim
+6728755657,"a friend reported someone revealed that london, england has the world's oldest subway system",3381.0,288.0,not verified,3.0,0.12050182141683641,opinion,claim
+2607417992,i read  in a discussion board a claim that mars has running water,667.0,246.0,not verified,2.0,0.08195510894027436,opinion,claim
+8938473793,"someone read  in the media a claim that the largest prime number has 17,425,170 digits",5275.0,1975.0,not verified,10.0,0.27106195389872867,opinion,claim
+9086811541,a friend read  in a discussion board a claim that new elements have been discovered outside the periodic table,5718.0,2036.0,not verified,7.0,0.2800348793816497,opinion,claim
+2561838079,i read  in the media a claim that australia has a bright pink lake,2424.0,624.0,not verified,4.0,0.11859716170551748,opinion,claim
+6849014187,a friend discovered on tv a claim that mobile phone use in india is nearly 100%,574.0,223.0,not verified,8.0,0.08667732192435307,opinion,claim
+4485748758,a colleague read  in the media a claim that playing dance music helps ward off mosquitoes,2522.0,846.0,not verified,17.0,0.1492006951359124,opinion,claim
+4410935492,a colleague learned  on an internet forum a claim that cannonballs were the first objects thrown in international shot put events in the early 1900s,2217.0,825.0,not verified,18.0,0.14665429841724442,opinion,claim
+9595460651,someone read  in a discussion board that about half of the world's population can access the web via a mobile device,2990.0,866.0,not verified,8.0,0.1447310201271672,opinion,claim
+4572600411,"someone read  in a discussion board a claim that the metro of st. petersburg, with an average depth of hundred meters, is the deepest metro in the world",4003.0,895.0,not verified,7.0,0.16444161032388227,opinion,claim
+3055438588,the news told me someone revealed that may 22nd is the least common birth date,2731.0,152.0,not verified,7.0,0.11060153799203942,opinion,claim
+1671461004,a friend read  in a discussion board a claim that windshield wipers were invented in 1905,1022.0,243.0,not verified,1.0,0.084627615645818,opinion,claim
+9449483597,i read  online that neptune radiates more heat than it gets from the sun,747.0,179.0,not verified,1.0,0.07980867235309996,opinion,claim
+8983825589,a friend read  on a website a claim that one-third of the world’s airports are located in the u.s.,4720.0,383.0,not verified,47.0,0.22818650710741872,opinion,claim
+3740568554,someone discovered on tv a claim that evidence from seymour island suggest that penguins were once 6 ft tall,11209.0,265.0,not verified,7.0,0.3122122697911488,opinion,claim
+7493590897,a colleague learned  from the news a claim that an average user spends 40% of their day on the internet,6193.0,576.0,not verified,10.0,0.19989432528489182,opinion,claim
+9879499110,i read  in the news a claim that we will all fly with individual jetpacks by 2032,2587.0,492.0,not verified,25.0,0.14947806937854557,opinion,claim
+2298161053,someone discovered on the radio a claim that the population of the united states increases by one person every 12 seconds,5912.0,677.0,not verified,17.0,0.2134381006687971,opinion,claim
+7337021558,someone learned  from the media that 90% of goods are shipped by ocean freight,6435.0,2424.0,not verified,6.0,0.32648309730841585,opinion,claim
+1236594147,a colleague read  on social media that 170-year-old champagne was found under the baltic sea,8554.0,189.0,not verified,50.0,0.3413248373067066,opinion,claim
+3561918148,someone discovered on tv that the largest pair of eyes in the world belongs to the giant squid,6465.0,403.0,not verified,7.0,0.19020095417137994,opinion,claim
+7055196310,i learned  on social media a claim that reindeer grow new antlers every year,6427.0,1829.0,not verified,7.0,0.28541058278788456,opinion,claim
+5150967357,i encountered a story mentioning that a single day on venus takes 243 earth days,10498.0,1012.0,not verified,17.0,0.37769404023722053,opinion,claim
+2961499980,i read a story mentioning that half of retail purchases are now made through a mobile device,1937.0,212.0,not verified,6.0,0.1006954570066565,opinion,claim
+1622973850,i told them an expert revealed that 90% of goods are shipped by ocean freight,8973.0,1244.0,not verified,0.0,0.2981476659125457,opinion,claim
+8657253312,a colleague learned  on social media a claim that the biggest passenger bus in the world operates in brazil,1318.0,510.0,not verified,3.0,0.09748799873181702,opinion,claim
+4517875746,a colleague claimed the media revealed a blue whale's heartbeat can be heard from two miles away,4415.0,1759.0,not verified,7.0,0.22427254159493082,opinion,claim
+5134100885,a colleague learned  from the news a claim that the moon is moving away from the earth,6070.0,2396.0,not verified,13.0,0.3351009900185601,opinion,claim
+6301808938,i learned  on social media a claim that snakes can predict earthquakes,1444.0,337.0,not verified,4.0,0.09449812119010614,opinion,claim
+4848836152,someone learned  from the news that the first commercial airplane flight lasted 23 minutes,9818.0,969.0,not verified,24.0,0.36910086295191213,opinion,claim
+4648221603,a colleague read  on a website that the moon was once part of the earth,2815.0,582.0,not verified,22.0,0.15169298966436984,opinion,claim
+6303457621,someone learned  on social media that 90% of the world’s data was generated after 2019,8359.0,1898.0,verified,47.0,0.16754676379010158,opinion,claim
+2460760122,a friend read  on social media that 20% of the world's oxygen is produced in the amazon jungles,850.0,50.0,not verified,4.0,0.07893989505569576,opinion,claim
+7661037965,a friend learned  on an internet forum a claim that the average car contains over 30000 unique parts,6986.0,2417.0,not verified,6.0,0.34762630001562256,opinion,claim
+8436475295,i learned  from the media that 90% of goods are shipped by ocean freight,1820.0,512.0,not verified,3.0,0.10523601252599335,opinion,claim
+9540904185,a friend learned  on social media that the longest commercial flight in history took around 30 hours,770.0,278.0,not verified,1.0,0.08167992734614027,opinion,claim
+1990745055,i learned  from the media that elvis presley has sold more records than the music band the beatles,4474.0,162.0,not verified,14.0,0.15048284412687452,opinion,claim
+8760085885,"someone learned  from the media that every three seconds, there is a birth taking place somewhere in the world",1762.0,507.0,not verified,1.0,0.10102911424817684,opinion,claim
+8024281909,a colleague read  in the media a claim that some ants can lift up to 20 times their own body weight,1074.0,27.0,not verified,2.0,0.07889783457819222,opinion,claim
+9800689779,i learned  online that a giant tortoise that was believed to be extinct was found in the galapagos islands,172.0,25.0,not verified,1.0,0.07112671318848263,opinion,claim
+3012367520,"a colleague discovered an article mentioning that london, england has the world's oldest subway system",1953.0,343.0,not verified,8.0,0.10770681105246838,opinion,claim
+1376634227,a colleague mentioned the media revealed adult cats only meow to humans,3844.0,1448.0,not verified,1.0,0.17852433024607528,opinion,claim
+6195232838,a friend mentioned someone revealed that mars has running water,3974.0,1105.0,not verified,32.0,0.2239199908588977,opinion,claim
+8003807262,someone read a report claiming that 90% of drivers admit to singing in the car,6703.0,32.0,not verified,16.0,0.1906019976550659,opinion,claim
+1913945948,i learned  on a website a claim that the roar of a lion can be heard up to 5 miles away,1602.0,132.0,not verified,1.0,0.08691850725064343,opinion,claim
+5881546040,the news mentioned someone discovered that the largest rock on earth is in australia,3543.0,1160.0,not verified,3.0,0.16115727621800835,opinion,claim
+3505308878,a friend learned  on a website a claim that bananas get their curved shape by growing towards the sun,4350.0,307.0,not verified,11.0,0.1491937939363951,opinion,claim
+7239498700,someone read  on social media a claim that reindeer grow new antlers every year,6295.0,1734.0,not verified,4.0,0.26442862042756476,opinion,claim
+7106773514,i mentioned an expert discovered that there are billions of eggs produced commercially each year,465.0,4.0,not verified,4.0,0.07547691726951877,opinion,claim
+9971721362,a friend read  in a discussion board that chihuahuas have the largest brain among dogs,4215.0,735.0,not verified,46.0,0.23642598168463436,opinion,claim
+4083252120,someone read a report mentioning that cats sleep for two-thirds of their lives,2807.0,344.0,not verified,7.0,0.11846178879093527,opinion,claim
+4366733956,a friend read  in the media that bubble wrap was originally designed to be used as wallpaper,8909.0,993.0,not verified,10.0,0.30408892937341736,opinion,claim
+3072573236,i learned  from the news a claim that there are billions of eggs produced commercially each year,6249.0,1385.0,not verified,15.0,0.2664968773895565,opinion,claim
+6850537146,a friend read  in a discussion board that the average british driver will spend around 99 days of their life stuck in traffic,6671.0,27.0,not verified,25.0,0.20750224903377734,opinion,claim
+7369972384,someone read  in the media that 12 plants and 5 animals make up 75% of diets around the world,1679.0,563.0,not verified,2.0,0.10388098114389033,opinion,claim
+1285848570,a friend learned  on social media a claim that dogs can understand up to 250 hand gestures and words,1495.0,556.0,not verified,0.0,0.10036319393036508,opinion,claim
+8257197024,a colleague learned  on an internet forum a claim that it is illegal to waste food in french supermarkets,7471.0,1120.0,not verified,4.0,0.2551795435330385,opinion,claim
+5233945594,a colleague claimed the media revealed ravens are always aware when someone is watching them,2606.0,665.0,not verified,14.0,0.13967862341799497,opinion,claim
+9990670349,someone learned  on an internet forum a claim that a modern formula 1 racing car can drive upside down in a tunnel at 120mph,504.0,87.0,not verified,6.0,0.07805834284110835,opinion,claim
+5842288152,"a colleague located an article mentioning that a common garden snail has over 12,000 teeth",7155.0,1926.0,not verified,26.0,0.36976201469232606,opinion,claim
+2541881312,a colleague learned  from the media that jobs in the field of agriculture are the most prevalent types of jobs in the world,1016.0,225.0,not verified,1.0,0.08446399209082045,opinion,claim
+9650404062,i told them an expert discovered that the most watched summer olympics event for the past 20 years has been gymnastics,1960.0,780.0,not verified,11.0,0.12761349674668743,opinion,claim
+4437937464,a colleague claimed the media revealed the rubik's cube is the best-selling product of all time,4252.0,761.0,not verified,2.0,0.15506066062780055,opinion,claim
+5512883557,a friend read  on social media a claim that a one-armed player scored the winning goal in the first soccer tournament world cup in 1930,682.0,270.0,not verified,0.0,0.08085010192367403,opinion,claim
+5821059269,someone learned  on a website that a full jumbo jet tank has enough fuel to drive a car around the world four times,1835.0,674.0,not verified,4.0,0.11240706946451018,opinion,claim
+4171007954,a colleague learned  on an internet forum that badminton is the fastest ball and net sport in the world,9122.0,1251.0,not verified,22.0,0.36355617836754806,opinion,claim
+9737289843,a colleague discovered on the news a claim that baked beans are not actually baked,4890.0,876.0,not verified,28.0,0.22355539336160246,opinion,claim
+4032105079,i mentioned an expert discovered that neptune was the first planet that was discovered before being seen through a telescope,9450.0,1161.0,not verified,6.0,0.3222505788170841,opinion,claim
+7012483451,a colleague learned  on an internet forum that snakes can predict earthquakes,3461.0,927.0,not verified,7.0,0.1545211599166787,opinion,claim
+5134535012,a friend learned  from the media a claim that the most watched summer olympics event for the past 20 years has been gymnastics,5798.0,1971.0,not verified,30.0,0.3368459190299682,opinion,claim
+7296863594,the news claimed someone revealed that x-rays can’t distinguish real diamonds from fake ones,10025.0,96.0,not verified,20.0,0.29328729897174766,opinion,claim
+8215473991,"someone read  online that the odds of getting a set of cards referred to as a royal flush is 1 in 649,740",32.0,0.0,not verified,1.0,0.06694519064608362,opinion,claim
+5827916211,someone located a report mentioning that yellowstone national park is home to a supervolcano,12137.0,716.0,not verified,9.0,0.37875820006999716,opinion,claim
+6673964991,a colleague read  in the media that bangkok's full name has 163 letters,1758.0,227.0,not verified,7.0,0.1007371268313747,opinion,claim
+1509765546,someone learned  from the media a claim that mercury & venus are the only 2 planets in our solar system that have no moons,3474.0,1156.0,not verified,6.0,0.1670377216569382,opinion,claim
+6462953361,a colleague read  in the news a claim that it rains diamonds on jupiter and saturn,170.0,47.0,not verified,0.0,0.06998812764968654,opinion,claim
+4583710080,i read  on social media that cold water is just as cleansing as hot water,411.0,163.0,not verified,1.0,0.07609514093924408,opinion,claim
+2546058555,i read  in a discussion board that seventy percent of small businesses are owned and operated by a single person.,1715.0,293.0,not verified,0.0,0.09359867926372267,opinion,claim
+3000605354,a friend learned  on an internet forum that damascus is the oldest continuously inhabited city in the world,2609.0,248.0,not verified,1.0,0.10352879943920335,opinion,claim
+8141137628,i read  in the news a claim that canada has the most lakes in the world,3556.0,838.0,not verified,18.0,0.17057892788464013,opinion,claim
+9409338187,a friend learned  from the media a claim that mice typically only live for 6 months in the wild,1253.0,41.0,not verified,2.0,0.08251356034888102,opinion,claim
+4459535938,the news mentioned someone discovered that cactus spines can be used to make hooks,7754.0,1238.0,not verified,9.0,0.2848826846336058,opinion,claim
+2721402502,someone discovered on tv a claim that humans are more likely to have a weird or scary dream when sleeping on their stomach,2671.0,991.0,not verified,16.0,0.15714128808985062,opinion,claim
+2270982263,"someone shared with me that the best selling single of all time is ""white christmas"" by bing crosby",1072.0,50.0,not verified,11.0,0.0909294856700208,opinion,claim
+7966296546,the news reported someone revealed that the longest recorded tennis match lasted for 11 hours,3687.0,323.0,not verified,2.0,0.1253475756447221,opinion,claim
+3139351070,"a friend read a study mentioning that a single lightning bolt has enough energy to toast 100,000 slices of bread",6807.0,277.0,not verified,10.0,0.19683465729812588,opinion,claim
+9762264514,someone read  in the media that jupiter has the most moons,8224.0,1049.0,not verified,49.0,0.3992655154753244,opinion,claim
+4017990949,someone discovered on tv that human eyeballs do not grow or change their size as they age,2064.0,797.0,not verified,3.0,0.12005124214854701,opinion,claim
+1303689864,i read  on social media that new elements have been discovered outside the periodic table,3357.0,239.0,not verified,20.0,0.14296664808174397,opinion,claim
+7243151256,the news mentioned someone revealed that the automotive industry employs about 9.9 million americans,1790.0,384.0,not verified,16.0,0.1160715324339785,opinion,claim
+2454793520,someone read  on a website a claim that the automotive industry employs about 9.9 million americans,8323.0,1820.0,verified,11.0,0.10778156323086507,opinion,claim
+9700188417,i read  in a discussion board a claim that melting glaciers make fizzy noises,6062.0,563.0,not verified,18.0,0.21172764524796317,opinion,claim
+5951002736,"i read  on a website that in a deck of cards, the king of hearts is the only king without a mustache",5939.0,621.0,not verified,10.0,0.19727869558995514,opinion,claim
+5972174481,i read  online that new elements have been discovered outside the periodic table,10396.0,1070.0,not verified,7.0,0.34858600938455275,opinion,claim
+2367140303,i read a story mentioning that mobile phone use in india is nearly 100%,2201.0,854.0,not verified,4.0,0.12513520685161472,opinion,claim
+7250528410,i read  in a discussion board a claim that we will all fly with individual jetpacks by 2032,7045.0,614.0,not verified,25.0,0.2585680938761843,opinion,claim
+4091640998,i learned  from the media that earth days are getting longer over time due to orbital expansion,8514.0,2095.0,not verified,7.0,0.3714768829823041,opinion,claim
+3402661204,"the news reported someone revealed that the largest prime number has 17,425,170 digits",5280.0,1970.0,not verified,40.0,0.3484403410115283,opinion,claim
+5754026966,someone read  in the news a claim that a modern formula 1 racing car can drive upside down in a tunnel at 120mph,2455.0,119.0,not verified,13.0,0.11237348782014245,opinion,claim
+8894932058,"someone learned  on an internet forum that the oldest surviving song is around 3,500 years old",4732.0,321.0,not verified,3.0,0.14349198318824485,opinion,claim
+2548023689,i read  on a website that adult cats only meow to humans,3402.0,1133.0,not verified,8.0,0.16582789666811615,opinion,claim
+6418224133,someone learned  from the news a claim that it is physically impossible for humans to keep their eyes open while sneezing,8807.0,344.0,not verified,19.0,0.2727833528452249,opinion,claim
+9060753474,a colleague read  in the media a claim that the moon is moving away from the earth,2568.0,382.0,not verified,1.0,0.10897090087903682,opinion,claim
+4403982066,a colleague learned  from the media that cats can't taste sweet flavors,2885.0,435.0,not verified,19.0,0.14153619692559782,opinion,claim
+2992963562,a friend reported someone revealed that more businesses will be owned by women than men by 2045,6588.0,515.0,not verified,18.0,0.22186787535558716,opinion,claim
+8523841168,"a friend reported someone revealed that 1920 was the last time the event ""tug-of-war"" was played in the summer olympics",1249.0,117.0,not verified,0.0,0.08148225277668475,opinion,claim
+9786875402,"a colleague discovered on tv that an average human child's developing body has over 300 bones, but by adulthood they'll have 206",6841.0,1114.0,not verified,30.0,0.3015855977693741,opinion,claim
+9132761394,i read  online that elephants will console each other during stressful situations,9991.0,66.0,not verified,0.0,0.23854968958812406,opinion,claim
+1925334638,i read  in the media a claim that there are 366 dimples on a regulation golf ball,600.0,12.0,not verified,4.0,0.07652888754251219,opinion,claim
+9277685719,"someone shared with me that the city with the largest bus network in the world is jakarta, indonesia",193.0,29.0,not verified,0.0,0.06978641644191497,opinion,claim
+9814935643,a colleague read  in the media that it takes an average of 364 licks to get to the center of a lollipop,2231.0,240.0,not verified,16.0,0.118729203410736,opinion,claim
+6960723436,someone read  in a discussion board that the red-billed quelea is the most common bird on earth,4673.0,1517.0,not verified,12.0,0.22477014541310525,opinion,claim
+5097898586,someone read  in the news that sound actually travels in space,4209.0,1404.0,not verified,15.0,0.21547318248474334,opinion,claim
+2905311702,a friend learned  in the media that neptune radiates more heat than it gets from the sun,6522.0,2177.0,not verified,5.0,0.31073441932404644,opinion,claim
+3812258098,a colleague discovered on the news a claim that our sense of smell and taste decreases by 20%-50% during airplane flights,4038.0,1042.0,not verified,33.0,0.22358969350049673,opinion,claim
+9410711189,"a friend read  in a discussion board that one type of parrot, kea parrots, laugh together when they're in a good mood",737.0,263.0,not verified,1.0,0.08324338225942729,opinion,claim
+6350827223,a colleague read  in the media that black cats are good luck in britain and japan,4196.0,631.0,not verified,17.0,0.17378090456843776,opinion,claim
+4829778695,a friend discovered on the news that it is physically impossible for humans to keep their eyes open while sneezing,381.0,62.0,not verified,2.0,0.07496760133820857,opinion,claim
+3499514076,a colleague learned  from the media a claim that a man once set a record by putting on over 260 t-shirts,3619.0,1368.0,not verified,15.0,0.19644904175943323,opinion,claim
+8715134584,i encountered a story mentioning that 90% of the world’s data was generated after 2019,1576.0,537.0,not verified,4.0,0.10421069141338313,opinion,claim
+3984935056,a friend mentioned someone discovered that sound actually travels in space,1242.0,348.0,not verified,2.0,0.0926340617241107,opinion,claim
+9229497355,"i read  on an internet forum a claim that your heart beats 100,000 times a day",6054.0,398.0,not verified,57.0,0.2971275974455472,opinion,claim
+7475973786,a colleague mentioned the media revealed new parents lose around 750 hours of sleep in the first year of their first child’s life,4406.0,717.0,not verified,22.0,0.19248792852569918,opinion,claim
+9714222020,someone learned  on social media that honeybees can recognize human faces,2715.0,855.0,not verified,6.0,0.13839498372193315,opinion,claim
+6190323138,a friend learned  in a discussion board that pineapples are named after pinecones,8418.0,2227.0,not verified,12.0,0.3955251249850634,opinion,claim
+5622615046,i claimed an expert discovered that the sun takes over one earth month to make a full rotation,1280.0,74.0,not verified,3.0,0.08507508230875072,opinion,claim
+6526427627,someone discovered on tv that x-rays can’t distinguish real diamonds from fake ones,4871.0,314.0,not verified,3.0,0.14563906410622118,opinion,claim
+7923291540,a friend told me someone revealed that the scottish were the first people to fry chicken,4140.0,786.0,not verified,36.0,0.21596545121471356,opinion,claim
+3538383819,a colleague read  on an internet forum that the netherlands is home to the population of tallest humans on earth,5166.0,50.0,not verified,30.0,0.18786727850796048,opinion,claim
+4284739994,a colleague reported the media revealed the netherlands is home to the population of tallest humans on earth,1314.0,138.0,not verified,0.0,0.08430426439963601,opinion,claim
+7813191956,a friend learned  online a claim that take out restaurants have been found in the remains of pompeii,4081.0,1603.0,not verified,5.0,0.20034070969411644,opinion,claim
+3891446113,someone learned  online a claim that it snows metal and rains acid on venus,5086.0,1128.0,not verified,12.0,0.21263726418007511,opinion,claim
+1913852489,the news told me someone revealed that the busiest airport in the world is in the united states,11831.0,3016.0,verified,6.0,0.24338631744081862,opinion,claim
+2634140441,a friend discovered on the radio a claim that seventy percent of small businesses are owned and operated by a single person.,320.0,60.0,not verified,2.0,0.07317551339327721,opinion,claim
+6708937793,someone read a report claiming that redwoods are the tallest trees,6793.0,795.0,not verified,62.0,0.36992146022672057,opinion,claim
+3908037462,i discovered on the radio a claim that black cats are good luck in britain and japan,7836.0,1896.0,not verified,28.0,0.39646984774474603,opinion,claim
+9544964128,i read  in the media that butterflies taste with their feet,2759.0,827.0,not verified,7.0,0.13848866194543008,opinion,claim
+2049139407,"a colleague learned  on a website a claim that an average human child's developing body has over 300 bones, but by adulthood they'll have 206",4214.0,998.0,not verified,46.0,0.26023555966485545,opinion,claim
+1657387884,"someone read  in a discussion board that the city with the largest bus network in the world is jakarta, indonesia",1017.0,258.0,not verified,0.0,0.08519739580003383,opinion,claim
+8304651807,"a friend read  in the media that blue whales eat 500,000 calories in 1 mouthful on average",11126.0,171.0,not verified,1.0,0.28460021057340457,opinion,claim
+3566078262,a friend learned  on social media a claim that the first cricket balls were made of tightly packed sheep wool.,1408.0,390.0,not verified,9.0,0.10133090667790268,opinion,claim
+4732869855,a colleague learned  from the media that a single day on venus takes 243 earth days,4266.0,400.0,not verified,6.0,0.14452310793079337,opinion,claim
+4923467066,a colleague learned  from the media a claim that millions of trees are estimated to be planted by squirrels that forgot their buried nuts,4916.0,112.0,not verified,2.0,0.13733891224854,opinion,claim
+3543309474,a colleague told them the media discovered most car horns honk in the key of f,318.0,93.0,not verified,0.0,0.073378806719685,opinion,claim
+4993911785,i read  on a website a claim that sloths can hold their breaths longer than dolphins,85.0,21.0,not verified,1.0,0.0693982759212417,opinion,claim
+4000729239,a colleague read  in a discussion board that outerspace partly smells like diesel fuel and barbeque,2635.0,287.0,not verified,13.0,0.12254767305231717,opinion,claim
+9617941495,i read  on social media that more businesses will be owned by women than men by 2045,5955.0,1025.0,not verified,60.0,0.3532411077984474,opinion,claim
+3231508619,someone read  in the news a claim that the scottish were the first people to fry chicken,460.0,50.0,not verified,0.0,0.07297581844227563,opinion,claim
+6716222558,a colleague learned  on a website a claim that cold water is just as cleansing as hot water,3448.0,25.0,not verified,23.0,0.1398183847942298,opinion,claim
+9623765393,a colleague read  in the media that the world generates 2.5 quintillion bytes of data every day,2427.0,771.0,not verified,3.0,0.12324250053900387,opinion,claim
+4645059852,a friend read  in the media a claim that damascus is the oldest continuously inhabited city in the world,2253.0,182.0,not verified,30.0,0.13729826405704537,opinion,claim
+6136858922,i read  in the media that earth days are getting longer over time due to orbital expansion,4966.0,1559.0,not verified,10.0,0.23326628888944034,opinion,claim
+3100941620,i learned  on a website that the bent joint in the legs of the flamingo is its ankles,2510.0,844.0,not verified,0.0,0.12411773414859562,opinion,claim
+3376395942,someone read  on social media that singapore has the fastest internet connectivity in the world.,5290.0,401.0,not verified,60.0,0.28208006014812326,opinion,claim
+4483189051,a friend read  in the media that the average british driver will spend around 99 days of their life stuck in traffic,9864.0,1061.0,not verified,11.0,0.3430278159609399,opinion,claim
+3337285734,a friend learned  on social media a claim that flossing your teeth improves memory,3241.0,304.0,verified,9.0,0.034018261839206976,opinion,claim
+3839712491,a colleague learned  from the media that the opposite sides of dice will always equal 7,3300.0,466.0,not verified,35.0,0.1762316473612403,opinion,claim
+4810486190,a colleague learned  on a website that india’s trains transport roughly 23 million passengers each day,2897.0,194.0,not verified,44.0,0.1734263221624892,opinion,claim
+4467190409,a friend learned  on social media a claim that the largest rock on earth is in australia,7463.0,1233.0,not verified,8.0,0.27275093945127227,opinion,claim
+1857132495,a colleague read  on an internet forum a claim that q' is the only letter that doesn’t appear in any u.s. state name,7478.0,399.0,not verified,4.0,0.20794211439015864,opinion,claim
+7768152746,"a friend learned  from the news that the most recorded song in history is ""summertime"" written by george gershwin and dorothy heyward",247.0,31.0,not verified,1.0,0.06972203807133726,opinion,claim
+3845522099,i told them an expert revealed that melting glaciers make fizzy noises,5636.0,1129.0,not verified,11.0,0.22260722014451484,opinion,claim
+1405943956,a colleague discovered on the radio that the eiffel tower leans away from the sun,6394.0,926.0,not verified,3.0,0.21146005029881165,opinion,claim
+4582578922,i discovered a story mentioning that the world’s largest pyramid cannot be found in egypt,4217.0,680.0,not verified,11.0,0.16366731681701197,opinion,claim
+6878987918,a colleague discovered on tv a claim that there are fewer stars in the sky than there are trees on earth,2647.0,668.0,not verified,2.0,0.12120331096827353,opinion,claim
+7576495466,someone discovered on the radio that the scottish were the first people to fry chicken,2570.0,413.0,not verified,2.0,0.11014505029293942,opinion,claim
+7189419671,"i encountered a story mentioning that at the first modern olympics, winners were awarded silver medals",2393.0,0.0,not verified,9.0,0.10361235413833025,opinion,claim
+3253758652,i learned  online that new parents lose around 750 hours of sleep in the first year of their first child’s life,3618.0,1399.0,not verified,21.0,0.21330359494151552,opinion,claim
+8767318597,"someone read  on a website that 99% of individuals in denmark, ireland and the united arab emirates have internet access",1299.0,211.0,not verified,2.0,0.08905309167613884,opinion,claim
+6958492257,a colleague located an article mentioning that mice typically only live for 6 months in the wild,2707.0,23.0,not verified,9.0,0.10769346133481894,opinion,claim
+8387244032,someone read  in the media that around 50% of the mined gold on earth comes from one source,3116.0,824.0,not verified,39.0,0.20462175441354957,opinion,claim
+7872238958,a colleague read an article claiming that pineapples are named after pinecones,4354.0,69.0,not verified,10.0,0.13783462193210538,opinion,claim
+2205085562,someone read  in a discussion board that lemurs were previously the size of gorillas,264.0,35.0,not verified,0.0,0.07036221900895878,opinion,claim
+2709970458,the news mentioned someone discovered that a pineapple plant can only produce one pineapple a year,7751.0,343.0,not verified,50.0,0.3214631738510275,opinion,claim
+2182648081,a colleague mentioned the media discovered baby spiders are called spiderlings,1382.0,76.0,not verified,16.0,0.09948300637222263,opinion,claim
+8930117636,a friend told me someone revealed that the world generates 2.5 quintillion bytes of data every day,11798.0,1562.0,verified,103.0,0.37371935134171097,opinion,claim
+8645084968,a colleague discovered on the radio that only one-fourth of the sahara desert is sandy,2020.0,566.0,not verified,24.0,0.13957859817241336,opinion,claim
+2611117928,a colleague reported the media revealed leeches were historically used to predict the weather,6581.0,131.0,not verified,2.0,0.16906318254164499,opinion,claim
+5646645946,"a colleague learned  online that the city with the largest bus network in the world is jakarta, indonesia",0.0,0.0,not verified,0.0,0.0673005260690942,opinion,claim
+7726145991,"i reported an expert discovered that london, england has the world's oldest subway system",2583.0,394.0,not verified,16.0,0.12794626234020323,opinion,claim
+8272613883,i read  online a claim that it rains diamonds on jupiter and saturn,5783.0,952.0,not verified,0.0,0.192764125275653,opinion,claim
+8660282567,"a friend read  on an internet forum that a common garden snail has over 12,000 teeth",7560.0,1259.0,not verified,4.0,0.26692133758154346,opinion,claim
+2517268198,a colleague read  in the media a claim that the first commercial airplane flight lasted 23 minutes,1252.0,441.0,not verified,3.0,0.09535979622791768,opinion,claim
+9072464433,"a colleague learned  online a claim that 1920 was the last time the event ""tug-of-war"" was played in the summer olympics",3030.0,773.0,not verified,15.0,0.15215846581713444,opinion,claim
+8290181533,i learned  on an internet forum that the moon’s craters might be the coldest places in the solar system,2412.0,633.0,not verified,27.0,0.15236814301133295,opinion,claim
+3909717889,a colleague read  online that 4 of the top 10 highest paid atheletes in the world are players in the american national basketball assocation (nba),2308.0,391.0,not verified,1.0,0.10660248786504734,opinion,claim
+7702114819,a friend encountered a study mentioning that a candle’s flame is blue in zero gravity,2168.0,247.0,not verified,6.0,0.10499071378099023,opinion,claim
+2111813602,i read  in the media that new parents lose around 750 hours of sleep in the first year of their first child’s life,6428.0,2116.0,not verified,15.0,0.32640318159745907,opinion,claim
+2042520713,a friend reported someone discovered that more people speak english as their second language than those who use it as their primary language,6077.0,1018.0,not verified,60.0,0.3512044704888826,opinion,claim
+6878499770,a colleague read  on a website that 20% of the world's oxygen is produced in the amazon jungles,4256.0,890.0,not verified,9.0,0.17210734460059907,opinion,claim
+1573115644,a colleague read  on social media that the continental tectonic plates move at the same rate that fingernails grow,2127.0,656.0,not verified,2.0,0.11277617162536668,opinion,claim
+2695965360,a colleague learned  on an internet forum a claim that the hottest planet in our solar system is venus.,1091.0,130.0,not verified,0.0,0.08157097891223186,opinion,claim
+8445756473,a colleague read  in the media that sound actually travels in space,260.0,46.0,not verified,0.0,0.07058764227781278,opinion,claim
+6174784629,someone learned  from the media a claim that the harmonica is the best selling musical instrument,1282.0,478.0,not verified,9.0,0.10364309027041763,opinion,claim
+1409053238,the news told me someone discovered that humans are more likely to have a weird or scary dream when sleeping on their stomach,728.0,139.0,not verified,5.0,0.08287733352469606,opinion,claim
+4915169360,i told them an expert discovered that seventy percent of small businesses are owned and operated by a single person.,4941.0,447.0,not verified,36.0,0.21808101161096227,opinion,claim
+7334026327,someone shared with me that the largest pair of eyes in the world belongs to the giant squid,3484.0,1092.0,not verified,3.0,0.1566687332778165,opinion,claim
+9675180128,someone learned  on an internet forum a claim that an octopus has three hearts,724.0,103.0,not verified,4.0,0.0806444681133881,opinion,claim
+7201593590,someone learned  from the news a claim that smelling green apples help with weight loss,10067.0,623.0,not verified,37.0,0.3858665657894811,opinion,claim
+8082627717,"a friend read  online a claim that american industrialist andrew carnegie had a net worth of $475 million usd, worth over $300 billion usd today",5496.0,1794.0,not verified,16.0,0.27580129752047955,opinion,claim
+7595912000,someone read  online a claim that the origins of the banjo instrument begin in africa,1427.0,549.0,not verified,1.0,0.09949846360076309,opinion,claim
+6132768860,"a friend read  in the media a claim that there are over 6,000 species of grass",5727.0,848.0,verified,26.0,0.06619762822981523,opinion,claim
+6936759979,"a friend read  in the media that the canary islands are named after types of dogs, not birds",7213.0,58.0,not verified,0.0,0.1759792915150371,opinion,claim
+3093375442,a colleague mentioned the media discovered damascus is the oldest continuously inhabited city in the world,3075.0,242.0,not verified,19.0,0.13517311163049783,opinion,claim
+8274399185,a friend discovered on the news that the most successful predator is a wild dog,5578.0,2155.0,not verified,4.0,0.27350442933330965,opinion,claim
+7996756687,someone read  on a website that the most successful predator is a wild dog,6711.0,387.0,not verified,77.0,0.37784725787249007,opinion,claim
+3007245540,someone read  online a claim that the sunset is blue on mars,4917.0,1766.0,not verified,23.0,0.2746556975653198,opinion,claim
+3483033060,a friend learned  from the news that it takes an average of 364 licks to get to the center of a lollipop,7905.0,1462.0,not verified,9.0,0.3058518581748193,opinion,claim
+9195625646,someone read  in the media a claim that sputnik was the first artificial satellite in space,4216.0,794.0,not verified,13.0,0.1735701120076194,opinion,claim
+8665075820,"a friend discovered on tv a claim that cows have ""best friends"" and will get stressed when separated",790.0,69.0,not verified,0.0,0.07525706050295444,opinion,claim
+7230541940,a friend read  in the media a claim that strawberries are the only known fruit to grow their seeds externally,1237.0,172.0,not verified,11.0,0.09524197519304611,opinion,claim
+2661881907,someone discovered on the radio a claim that some ants can lift up to 20 times their own body weight,8259.0,942.0,not verified,6.0,0.2674897638316076,opinion,claim
+4450885207,a colleague learned  in a discussion board a claim that sea otters are born unable to swim,5461.0,1684.0,not verified,33.0,0.3116959963916617,opinion,claim
+3789233238,i read  online that a man once set a record by putting on over 260 t-shirts,5394.0,1850.0,not verified,9.0,0.2612114180788593,opinion,claim
+9377185536,a friend learned  in the media that sound actually travels in space,3792.0,51.0,verified,2.0,0.03070861459241314,opinion,claim
+2402917382,someone read  in a discussion board a claim that sweden has the most islands of any country,3041.0,936.0,not verified,28.0,0.1871218080062267,opinion,claim
+3966074840,someone read  on an internet forum a claim that 4 of the top 10 highest paid atheletes in the world are players in the american national basketball assocation (nba),1998.0,7.0,not verified,30.0,0.12563869809361072,opinion,claim
+2923104610,i read  on a website a claim that the japanese word ‘karaoke’ comes from a phrase meaning ’empty orchestra’,1538.0,159.0,not verified,11.0,0.09745082508157743,opinion,claim
+5603393235,i learned  from the media a claim that butterflies taste with their feet,7229.0,2541.0,not verified,5.0,0.35963468493216333,opinion,claim
+1593120024,i discovered on tv that ravens are always aware when someone is watching them,3267.0,983.0,not verified,16.0,0.17115800951953186,opinion,claim
+2983196381,a friend encountered a study claiming that it is physically impossible for humans to keep their eyes open while sneezing,257.0,91.0,not verified,1.0,0.07131144215122798,opinion,claim
+6701706422,a friend discovered a study mentioning that human eyeballs do not grow or change their size as they age,3656.0,752.0,not verified,23.0,0.1801374200212572,opinion,claim
+5433413375,a colleague discovered on tv a claim that 20% of the world's oxygen is produced in the amazon jungles,1846.0,486.0,not verified,4.0,0.10491213844026703,opinion,claim
+5318031006,"a colleague discovered an article claiming that london, england has the world's oldest subway system",4710.0,1369.0,not verified,23.0,0.24362264788362198,opinion,claim
+9124543866,a colleague read  in a discussion board a claim that frigate birds can sleep while flying,7885.0,1189.0,not verified,1.0,0.26508097373308415,opinion,claim
+2896778836,a colleague learned  on social media a claim that baby octopuses are the size of a flea,4572.0,1663.0,not verified,32.0,0.28037401210357416,opinion,claim
+7246010468,a colleague reported the media discovered neptune’s winds are the fastest in the solar system,3788.0,466.0,not verified,1.0,0.1313526416309333,opinion,claim
+4845679160,a colleague told them the media discovered new parents lose around 750 hours of sleep in the first year of their first child’s life,4919.0,614.0,not verified,4.0,0.16248352356411322,opinion,claim
+5822618087,someone learned  on an internet forum that microbes from the sahara desert help feed the amazon rainforest,4424.0,1217.0,not verified,65.0,0.3253980255587716,opinion,claim
+8641781551,i read  on a website that flossing your teeth improves memory,7070.0,185.0,not verified,18.0,0.2136598164411211,opinion,claim
+6540003916,a friend learned  online that ketchup leaves the bottle at a measured speed of 25 miles per year,9374.0,338.0,not verified,30.0,0.3188877431160605,opinion,claim
+3306993889,someone read  in a discussion board a claim that the biggest passenger bus in the world operates in brazil,4035.0,1171.0,not verified,66.0,0.32134797673447135,opinion,claim
+5634932357,the news reported someone revealed that the longest recorded cricket match lasted 14 days,2885.0,531.0,not verified,18.0,0.14420832143361395,opinion,claim
+7046257032,"a colleague read  on an internet forum that london, england has the world's oldest subway system",6521.0,1238.0,not verified,18.0,0.27192418325052103,opinion,claim
+3353198080,a friend learned  online that a banana is technically a berry,1243.0,179.0,not verified,11.0,0.09431944385367319,opinion,claim
+3723473194,i read  in a discussion board a claim that the world generates 2.5 quintillion bytes of data every day,3963.0,44.0,not verified,7.0,0.12580401810412212,opinion,claim
+9525265534,a friend learned  on social media a claim that redwoods are the tallest trees,2262.0,720.0,not verified,5.0,0.12283483220287739,opinion,claim
+5146528825,a friend discovered on the news a claim that strawberries are the only known fruit to grow their seeds externally,1747.0,444.0,not verified,2.0,0.10129772329056852,opinion,claim
+3198498900,i discovered on tv that apple seeds contain cyanide,4528.0,1167.0,not verified,21.0,0.21838799949273335,opinion,claim
+6841340350,a friend learned  from the media a claim that the first cricket balls were made of tightly packed sheep wool.,4949.0,321.0,not verified,2.0,0.14665162052287595,opinion,claim
+1601759714,"i read  on social media a claim that the city with the largest bus network in the world is jakarta, indonesia",2076.0,216.0,not verified,15.0,0.11415222626564048,opinion,claim
+4066500760,a friend read  on an internet forum a claim that mars has running water,1153.0,179.0,not verified,1.0,0.08465557940082902,opinion,claim
+9018967214,someone learned  on social media a claim that nucelear fission is now being used to produce electricity,2424.0,208.0,not verified,6.0,0.10777182745250458,opinion,claim
+5190550239,a colleague learned  from the media that applying an equal amount of pressure to the total surface area of an egg will prevent it from breaking,3341.0,95.0,not verified,4.0,0.11334368083390667,opinion,claim
+1332583913,i read  on social media that there are currently 6 spacecrafts on mars,1471.0,318.0,not verified,2.0,0.09445840867207811,opinion,claim
+4068991938,someone learned  from the media a claim that there are 366 dimples on a regulation golf ball,8827.0,315.0,not verified,8.0,0.24342235878302487,opinion,claim
+3938725996,someone learned  on social media a claim that dubai is an island created by humans,1815.0,654.0,not verified,26.0,0.14144072935285934,opinion,claim
+1340806010,i read  in a discussion board a claim that strawberries are the only known fruit to grow their seeds externally,1887.0,97.0,not verified,5.0,0.09468957229419728,opinion,claim
+5259217033,a colleague reported the media revealed alaska is the only u.s. state whose name can be typed on a single row on the american standard keyboard,572.0,116.0,not verified,7.0,0.0817181775642628,opinion,claim
+5058277050,"i read  in the media a claim that shanghai, china has the world's longest subway system",4950.0,146.0,not verified,4.0,0.14250592589327837,opinion,claim
+2568841436,someone discovered on the radio a claim that the largest rock on earth is in australia,1282.0,319.0,not verified,3.0,0.09085274999344006,opinion,claim
+2761414285,a friend read  in the media that 90% of goods are shipped by ocean freight,5220.0,647.0,not verified,19.0,0.19905334650432216,opinion,claim
+5215107913,someone located a report claiming that captive ravens can speak better than parrots,1906.0,642.0,not verified,7.0,0.11525579127495056,opinion,claim
+6868443440,a friend read a study mentioning that more people speak english as their second language than those who use it as their primary language,3506.0,864.0,not verified,7.0,0.15457990845068548,opinion,claim
+9949163247,a friend learned  from the news a claim that 1 in 3 people have never used the internet,1234.0,54.0,not verified,0.0,0.08110921926455095,opinion,claim
+8419393291,a friend read a study claim that jupiter has the most moons,4292.0,334.0,not verified,47.0,0.22044865567583782,opinion,claim
+9431625142,a colleague mentioned the media revealed kite flying is a professional sport in thailand.,2157.0,692.0,not verified,12.0,0.1309493219933192,opinion,claim
+8017954334,a friend learned  online a claim that the highest total mileage clocked by a single car is 2850000 million miles,1101.0,343.0,not verified,4.0,0.09042482771674376,opinion,claim
+1786941090,the news told me someone revealed that the elasticity of rubber bands will last much longer when they are refrigerated,7498.0,2420.0,not verified,8.0,0.3723179571266848,opinion,claim
+5792914043,i discovered on the radio a claim that an espresso maker has been sent to space,1709.0,69.0,not verified,0.0,0.08691653524859244,opinion,claim
+9638221251,"someone read  in the media a claim that shanghai, china has the world's longest subway system",1381.0,12.0,not verified,16.0,0.09738952172294835,opinion,claim
+5683984569,i learned  on an internet forum a claim that may 22nd is the least common birth date,1881.0,186.0,not verified,14.0,0.10942199566817523,opinion,claim
+5598168481,a friend read  on an internet forum that humans can’t taste food without saliva,1993.0,728.0,not verified,8.0,0.12326643376797852,opinion,claim
+5331445928,i discovered on the radio that captive ravens can speak better than parrots,616.0,68.0,not verified,1.0,0.07551741063777684,opinion,claim
+6885254898,i learned  from the news that around 50% of the mined gold on earth comes from one source,4729.0,1007.0,not verified,50.0,0.2836383986050176,opinion,claim
+5093074817,a friend discovered on the news a claim that the chinese began to document halley’s comet in 240 b.c.,6311.0,1665.0,not verified,41.0,0.35763836643728275,opinion,claim
+4496210621,a friend learned  from the news a claim that mars has running water,3604.0,293.0,not verified,4.0,0.12581231927167524,opinion,claim
+9938019961,"someone read  on a website a claim that a single lightning bolt has enough energy to toast 100,000 slices of bread",1353.0,406.0,not verified,0.0,0.09255966248365599,opinion,claim
+5724758386,a friend learned  from the news that the red-billed quelea is the most common bird on earth,4884.0,1679.0,not verified,43.0,0.3206316505536284,opinion,claim
+5186453797,a friend discovered on the radio a claim that a giant tortoise that was believed to be extinct was found in the galapagos islands,7745.0,2409.0,not verified,2.0,0.35777862609780375,opinion,claim
+3076024542,a friend read  online a claim that new zealanders have more pets per household than any other country,281.0,91.0,not verified,0.0,0.07296839638982466,opinion,claim
+8432090754,a friend mentioned someone revealed that ancient egyptians slept on pillows made of stone,1181.0,242.0,not verified,3.0,0.0896752536032781,opinion,claim
+4909303799,i told them an expert discovered that the folds in a chef’s hat represents the number of ways that someone can cook an egg,946.0,146.0,not verified,2.0,0.08315306984681103,opinion,claim
+7903975965,a colleague read  on social media that chihuahuas have the largest brain among dogs,5065.0,754.0,not verified,12.0,0.1880439312124651,opinion,claim
+7225401363,a friend learned  on a website that a banana is technically a berry,6330.0,1453.0,not verified,30.0,0.3128481561517067,opinion,claim
+1628205477,a friend learned  on an internet forum a claim that reindeer grow new antlers every year,558.0,198.0,not verified,2.0,0.07973827528140343,opinion,claim
+4841990818,i learned  on social media that people are born with only 2 natural fears: the fear of falling and the fear of loud sounds,5748.0,2253.0,not verified,18.0,0.3236829950581259,opinion,claim
+3286743487,a friend read  in a discussion board that new elements have been discovered outside the periodic table,3729.0,1335.0,not verified,38.0,0.2479539291786511,opinion,claim
+9293849128,"i read  online a claim that about once a year, an asteroid the size of a car enters earth’s atmosphere",1964.0,73.0,not verified,3.0,0.09149149857104488,opinion,claim
+8976417201,someone read  on an internet forum that snakes can predict earthquakes,5352.0,1718.0,not verified,8.0,0.24817690538221016,opinion,claim
+2683045706,a colleague discovered on tv that bathwater stays warmer for a longer duration with bubbles,7026.0,137.0,not verified,12.0,0.19718727457099916,opinion,claim
+2510947399,someone discovered on tv a claim that chihuahuas have the largest brain among dogs,5796.0,1543.0,not verified,29.0,0.30048865554798254,opinion,claim
+3970444466,a colleague located an article mentioning that bottled water has an expiration date,1227.0,378.0,not verified,0.0,0.09124501284614361,opinion,claim
+3441401426,a colleague claimed the media revealed bottled water has an expiration date,3867.0,1210.0,not verified,6.0,0.1758761721316795,opinion,claim
+6495795522,the news reported someone revealed that around 50% of the mined gold on earth comes from one source,3080.0,371.0,not verified,2.0,0.11815796541124735,opinion,claim
+4377787724,a colleague mentioned the media discovered the most watched summer olympics event for the past 20 years has been gymnastics,2337.0,447.0,not verified,0.0,0.10565355996844195,opinion,claim
+8672634640,a friend read  in the media a claim that smelling green apples help with weight loss,2687.0,982.0,not verified,9.0,0.14757164794785038,opinion,claim
+2206991959,a friend read a study mentioning that it would take less than a month to get to the moon by car at 60mph,6142.0,1444.0,not verified,0.0,0.23134671660313033,opinion,claim
+3661727603,a friend read  online that 1 billion cars are currently in use around the world,2360.0,761.0,not verified,27.0,0.15772156269109583,opinion,claim
+2044383893,someone discovered on tv that neptune’s winds are the fastest in the solar system,484.0,177.0,not verified,1.0,0.07582701830310945,opinion,claim
+5239742752,i learned  from the media that violins are constructed from 70 individual wooden pieces,5840.0,1037.0,not verified,40.0,0.290678447909686,opinion,claim
+2280634353,a friend read  in the media a claim that the concorde was the fastest passenger jet ever,7219.0,1295.0,not verified,11.0,0.2771518714520277,opinion,claim
+9943102346,a friend read  in the media that mice typically only live for 6 months in the wild,532.0,108.0,not verified,1.0,0.07609947196483169,opinion,claim
+2061047011,a friend read a study mentioning that the insect population of the world is 1 billion times more than the world population,5363.0,736.0,not verified,17.0,0.2054734624889747,opinion,claim
+6712923198,a colleague learned  from the media a claim that astronauts can grow as much as two inches in space,941.0,110.0,not verified,1.0,0.08035299429095599,opinion,claim
+7367334463,the news reported someone revealed that strawberries are the only known fruit to grow their seeds externally,7365.0,1287.0,not verified,20.0,0.305407346734779,opinion,claim
+3255370237,a colleague learned  on social media a claim that a pound of houseflies contains more protein than a pound of beef,7218.0,57.0,not verified,16.0,0.2041910642725624,opinion,claim
+4605103533,a friend learned  on a website a claim that it would take 258 earth days to drive around one of saturn’s rings at a speed of 75 mph,1400.0,241.0,not verified,6.0,0.09413901589345486,opinion,claim
+6612185795,a friend read  in a discussion board that frigate birds can sleep while flying,1415.0,282.0,not verified,3.0,0.09280126632848118,opinion,claim
+4311544617,a colleague read  in a discussion board a claim that 90% of drivers admit to singing in the car,1355.0,2.0,not verified,12.0,0.09326787944034398,opinion,claim
+9406682090,i discovered a story mentioning that windshield wipers were invented in 1905,1873.0,578.0,not verified,3.0,0.10896220155714653,opinion,claim
+3645104682,someone learned  on social media a claim that one-third of the world’s airports are located in the u.s.,11697.0,756.0,not verified,14.0,0.3829665534548,opinion,claim
+1336358817,the news claimed someone discovered that the pupil of a goat is rectangular,3066.0,629.0,not verified,16.0,0.14697925753326513,opinion,claim
+9975455891,someone learned  from the media that leeches were historically used to predict the weather,2563.0,934.0,not verified,27.0,0.17102170865873656,opinion,claim
+4190263117,someone learned  on an internet forum a claim that the average car contains over 30000 unique parts,131.0,26.0,not verified,0.0,0.069921744898236,opinion,claim
+3437807661,a friend learned  from the media that 1 in 3 people have never used the internet,889.0,48.0,not verified,1.0,0.07884340335319395,opinion,claim
+7196580736,a friend discovered on the radio that playing dance music helps ward off mosquitoes,6427.0,1158.0,not verified,60.0,0.37548449167914966,opinion,claim
+2874066764,a colleague learned  on social media that there are about 582 million entrepreneurs in the world,333.0,34.0,not verified,2.0,0.07312504299133205,opinion,claim
+5195719861,a colleague read  in the media a claim that the number of businesses allowing employees to bring pets to the workplace has grown by 6% worldwide,2983.0,349.0,not verified,2.0,0.11491650948795362,opinion,claim
+7257122297,someone read a report claiming that driving south from detroit will lead to canada,1829.0,299.0,not verified,4.0,0.09976296968652698,opinion,claim
+6163923579,a colleague claimed the media revealed neptune’s winds are the fastest in the solar system,11083.0,2978.0,verified,37.0,0.2810076248678752,opinion,claim
+2295828460,someone learned  on an internet forum a claim that insects are attracted to light because of the moon,9618.0,1339.0,not verified,12.0,0.35915959082759186,opinion,claim
+8985519409,someone read  on a website a claim that the first cruise ship set sail in 1900,3119.0,173.0,not verified,4.0,0.11373941589490677,opinion,claim
+7852592354,i learned  from the media that more people speak english as their second language than those who use it as their primary language,4558.0,1224.0,not verified,3.0,0.18627481772422372,opinion,claim
+6066159783,someone located a report mentioning that the bent joint in the legs of the flamingo is its ankles,5417.0,291.0,not verified,5.0,0.158864357128375,opinion,claim
+2039708031,someone discovered a report mentioning that violins are constructed from 70 individual wooden pieces,4122.0,379.0,not verified,9.0,0.1447907148562647,opinion,claim
+2460110649,"someone learned  in a discussion board that every three seconds, there is a birth taking place somewhere in the world",9205.0,1376.0,not verified,11.0,0.34556091256096666,opinion,claim
+3690159729,a friend read  in the media a claim that humans are more likely to have a weird or scary dream when sleeping on their stomach,742.0,5.0,not verified,2.0,0.07606881557086564,opinion,claim
+2299281498,the news claimed someone revealed that children are born less frequently on saturdays,3252.0,997.0,not verified,25.0,0.18559971009050524,opinion,claim
+9999873075,i read  on an internet forum a claim that flossing your teeth improves memory,923.0,211.0,not verified,3.0,0.08336754744753505,opinion,claim
+9543001608,i discovered a story claiming that the bent joint in the legs of the flamingo is its ankles,1904.0,300.0,not verified,0.0,0.09623813387309466,opinion,claim
+8083833078,someone learned  from the news a claim that mobile phone use in india is nearly 100%,5794.0,162.0,not verified,13.0,0.1752448773146078,opinion,claim
+3036420463,a colleague discovered on the news a claim that the bent joint in the legs of the flamingo is its ankles,6431.0,2444.0,not verified,2.0,0.32074050560255696,opinion,claim
+6473242746,a colleague learned  from the news a claim that reindeer grow new antlers every year,1218.0,423.0,not verified,7.0,0.0976865100804204,opinion,claim
+2514907730,the news reported someone discovered that the folds in a chef’s hat represents the number of ways that someone can cook an egg,1678.0,323.0,not verified,6.0,0.09925729155194829,opinion,claim
+8322280414,a friend learned  on social media that the roar of a lion can be heard up to 5 miles away,3538.0,651.0,not verified,27.0,0.1798612121901001,opinion,claim
+8764485408,i read  on social media that evidence from seymour island suggest that penguins were once 6 ft tall,4238.0,342.0,not verified,4.0,0.1374639696791211,opinion,claim
+5606314095,someone learned  on a website a claim that the first cruise ship set sail in 1900,7731.0,998.0,not verified,30.0,0.3222686760956023,opinion,claim
+6226293151,a friend told me someone revealed that making emotional facial expressions can prompt humans to have those emotions,5188.0,614.0,not verified,1.0,0.16276514314854174,opinion,claim
+4723169357,the news claimed someone discovered that sneezing while traveling at 60 mph makes you close your eyes for 50 feet,6209.0,108.0,not verified,58.0,0.2829280804157819,opinion,claim
+8929150392,a colleague learned  from the media that humans will live on mars by 2035,3379.0,535.0,not verified,18.0,0.15362560674807524,opinion,claim
+2472050084,i read  on social media a claim that the highest total mileage clocked by a single car is 2850000 million miles,6037.0,767.0,not verified,17.0,0.22324382683566024,opinion,claim
+2523995519,a colleague read  on an internet forum a claim that sputnik was the first artificial satellite in space,3357.0,149.0,not verified,6.0,0.11896511903807006,opinion,claim
+4292403296,a friend read  in a discussion board that the eiffel tower leans away from the sun,3649.0,239.0,not verified,50.0,0.20564512974330762,opinion,claim
+8443293392,someone learned  on a website that a one-armed player scored the winning goal in the first soccer tournament world cup in 1930,1674.0,30.0,not verified,0.0,0.08540176730854754,opinion,claim
+6244057724,someone read a report claiming that dogs can understand up to 250 hand gestures and words,1435.0,215.0,not verified,0.0,0.08646154911228277,opinion,claim
+8375250577,a colleague read  on an internet forum a claim that technicolored squirrels roam the lands of southern india,2473.0,247.0,not verified,0.0,0.10168212741441496,opinion,claim
+6417608731,a colleague discovered an article mentioning that the eiffel tower leans away from the sun,312.0,92.0,not verified,1.0,0.07349651317850148,opinion,claim
+2549142934,a colleague discovered on the news a claim that badminton is the fastest ball and net sport in the world,4273.0,24.0,not verified,13.0,0.13805991200450018,opinion,claim
+1576328975,a colleague learned  on social media a claim that cold water is just as cleansing as hot water,387.0,21.0,not verified,0.0,0.0715445452799276,opinion,claim
+5152746570,i learned  from the news a claim that a pineapple plant can only produce one pineapple a year,3104.0,100.0,not verified,42.0,0.16547761342857925,opinion,claim
+8563802541,the news told me someone discovered that iceland is growing 5 centimeters per year,914.0,196.0,not verified,6.0,0.08735438097021242,opinion,claim
+8080153346,someone learned  online a claim that outerspace partly smells like diesel fuel and barbeque,3626.0,902.0,not verified,23.0,0.1848979948571703,opinion,claim
+6692371369,"someone read  on a website that the metro of st. petersburg, with an average depth of hundred meters, is the deepest metro in the world",674.0,127.0,not verified,1.0,0.07647288794859941,opinion,claim
+8060733756,a friend learned  on social media a claim that a man once set a record by putting on over 260 t-shirts,5734.0,1343.0,not verified,18.0,0.25462042162321363,opinion,claim
+8144294833,a friend learned  on a website a claim that the average car has more than 100 miles of code in the vehicle’s internal computer,27.0,7.0,not verified,0.0,0.06784986039068364,opinion,claim
+6869765598,a friend read  on social media that the average car has more than 100 miles of code in the vehicle’s internal computer,4334.0,900.0,not verified,1.0,0.16187924802546017,opinion,claim
+8282546361,a friend claimed someone revealed that you can fit about 400 grapevines in one acre of land,6079.0,1414.0,not verified,3.0,0.23560727474203258,opinion,claim
+4323731868,the news told me someone revealed that x-rays can’t distinguish real diamonds from fake ones,710.0,195.0,not verified,1.0,0.08029058634897535,opinion,claim
+7786546714,i learned  on an internet forum a claim that the queens in ant colonies live for around 30 years,7496.0,931.0,not verified,3.0,0.2407585101813421,opinion,claim
+2561406575,a colleague read  in the media a claim that bees can fly higher than mount everest,1050.0,187.0,not verified,7.0,0.09003814031826907,opinion,claim
+5381455466,someone learned  from the media that antarctica is the only continent without any reptiles or snakes,3230.0,1162.0,not verified,23.0,0.19054103544522294,opinion,claim
+8270703667,a colleague learned  from the media that the average car contains over 30000 unique parts,1204.0,106.0,not verified,0.0,0.08189197692674721,opinion,claim
+8060217608,i read  on a website that one strand of hair can hold up to 3 ounces of weight,2670.0,647.0,not verified,17.0,0.14534240162419265,opinion,claim
+6325827526,someone read  in a discussion board that new islands are being formed by volcanoes in the sea everyday,1494.0,156.0,not verified,10.0,0.09693620230006827,opinion,claim
+3427891903,i told them an expert discovered that bananas get their curved shape by growing towards the sun,9085.0,284.0,not verified,41.0,0.3406933224030876,opinion,claim
+2106970382,a friend discovered on tv that australia has a bright pink lake,7409.0,957.0,not verified,10.0,0.2568905224540329,opinion,claim
+7006852965,i encountered a story mentioning that around 50% of the mined gold on earth comes from one source,1126.0,205.0,not verified,1.0,0.08502272285128964,opinion,claim
+2789887819,the news told me someone discovered that cats sleep for two-thirds of their lives,282.0,59.0,not verified,1.0,0.07236965803942896,opinion,claim
+3753987744,a friend learned  online a claim that the longest recorded tennis match lasted for 11 hours,11353.0,388.0,not verified,4.0,0.31612754183488145,opinion,claim
+1256624350,i learned  on social media that the chicken is the closest relative to the t-rex,267.0,62.0,not verified,2.0,0.07384314718990914,opinion,claim
+7900173806,i reported an expert discovered that 4 of the top 10 highest paid atheletes in the world are players in the american national basketball assocation (nba),6691.0,817.0,not verified,4.0,0.2141681732157127,opinion,claim
+9121303448,i read  online a claim that outerspace partly smells like diesel fuel and barbeque,4720.0,818.0,not verified,0.0,0.16282766337747656,opinion,claim
+6740362415,a friend read  in a discussion board that it would take 258 earth days to drive around one of saturn’s rings at a speed of 75 mph,1260.0,135.0,not verified,9.0,0.09288856001501078,opinion,claim
+5994049368,a friend read  in the media a claim that the average british driver will spend around 99 days of their life stuck in traffic,3735.0,1050.0,not verified,2.0,0.15787489430832424,opinion,claim
+8170161359,a colleague discovered on tv that new parents lose around 750 hours of sleep in the first year of their first child’s life,1550.0,401.0,not verified,16.0,0.11402259812944981,opinion,claim
+5883315624,i learned  from the news that it takes an average of 364 licks to get to the center of a lollipop,2917.0,660.0,not verified,0.0,0.12342782026869825,opinion,claim
+5463702507,someone learned  from the news that earth days are getting longer over time due to orbital expansion,10493.0,138.0,not verified,15.0,0.301818000615545,opinion,claim
+9109697952,i learned  from the media a claim that playing dance music helps ward off mosquitoes,12209.0,2300.0,verified,70.0,0.3884827846404514,opinion,claim
+2691052851,a friend read  online that the longest recorded cricket match lasted 14 days,1885.0,229.0,not verified,9.0,0.10220727214604663,opinion,claim
+1330305318,someone learned  in a discussion board that one-third of the world’s airports are located in the u.s.,5345.0,599.0,not verified,19.0,0.19867342060062942,opinion,claim
+2772829990,a colleague read  on social media a claim that the most productive work day of the week is tuesday,4318.0,541.0,not verified,26.0,0.18525432035883937,opinion,claim
+1480241873,a friend discovered on the radio that humans have jumped further than horses in the olympics,4084.0,955.0,not verified,1.0,0.1584202920666984,opinion,claim
+7429903801,a friend learned  online that windshield wipers were invented in 1905,2040.0,443.0,not verified,10.0,0.11442391400748497,opinion,claim
+7200328984,a colleague read  in a discussion board that the volcano olympus mons on mars is over 3 times taller than mount everest,3833.0,423.0,not verified,3.0,0.13357669747073941,opinion,claim
+1385017396,a friend read a study mentioning that dubai is an island created by humans,5146.0,1003.0,not verified,22.0,0.22696249580696481,opinion,claim
+4053911143,someone read  online a claim that nucelear fission is now being used to produce electricity,3255.0,223.0,not verified,1.0,0.11304011868659469,opinion,claim
+8072875141,i discovered on the news that elvis presley has sold more records than the music band the beatles,5510.0,825.0,not verified,11.0,0.2017776001040298,opinion,claim
+4883883944,a colleague read  on social media a claim that the first cricket balls were made of tightly packed sheep wool.,3760.0,213.0,not verified,24.0,0.1559708273137954,opinion,claim
+4523165824,someone learned  from the news that it is illegal to waste food in french supermarkets,5922.0,2056.0,not verified,43.0,0.39245697848220495,opinion,claim
+8935113107,someone read  in the news that austrian physicist erwin schrödinger was allergic to cats,1432.0,12.0,not verified,2.0,0.08240875391714741,opinion,claim
+8043249991,the news mentioned someone discovered that cats sleep for two-thirds of their lives,4681.0,790.0,not verified,8.0,0.1756968473460182,opinion,claim
+8939626667,a friend learned  from the media that damascus is the oldest continuously inhabited city in the world,472.0,151.0,not verified,1.0,0.0761642758069202,opinion,claim
+2438243601,i learned  on an internet forum a claim that no two tongue prints are alike,131.0,40.0,not verified,1.0,0.07001613033165743,opinion,claim
+3424864755,a friend reported someone discovered that humans have jumped further than horses in the olympics,8018.0,1029.0,not verified,0.0,0.25330953870197803,opinion,claim
+7726349101,i read  in the media that lightning strikes somewhere on earth about 100 times every second,3947.0,1398.0,not verified,14.0,0.2031988916337517,opinion,claim
+3842673234,a colleague discovered on tv a claim that snakes can predict earthquakes,4860.0,1441.0,not verified,6.0,0.21398536863351492,opinion,claim
+3197002585,a colleague learned  online that the longest recorded cricket match lasted 14 days,1947.0,406.0,not verified,2.0,0.10252418342630909,opinion,claim
+2612106832,i learned  on social media that the eiffel tower gets taller during the summer,5537.0,1061.0,not verified,49.0,0.3098938291568418,opinion,claim
+5133650502,i learned  on social media that redwoods are the tallest trees,12876.0,102.0,not verified,10.0,0.36257405383139585,opinion,claim
+5235769692,someone shared with me that about half of the world's population can access the web via a mobile device,10160.0,1050.0,not verified,27.0,0.3989610305915601,opinion,claim
+6527654685,a friend learned  from the news that playing dance music helps ward off mosquitoes,1926.0,185.0,not verified,12.0,0.10751657993940755,opinion,claim
+4935691902,someone read  in the media that austrian physicist erwin schrödinger was allergic to cats,1660.0,300.0,not verified,10.0,0.10456735866363442,opinion,claim
+9780971954,someone read  on a website that some ants can lift up to 20 times their own body weight,1910.0,458.0,not verified,5.0,0.10769182740370609,opinion,claim
+5969286371,i learned  from the news a claim that baby octopuses are the size of a flea,8133.0,27.0,not verified,43.0,0.2905158881772195,opinion,claim
+4074370860,a friend learned  in the media a claim that neptune’s winds are the fastest in the solar system,1813.0,408.0,not verified,3.0,0.10057885117989285,opinion,claim
+2722657417,a colleague discovered an article claiming that buttermilk does not contain any butter,7091.0,1067.0,not verified,13.0,0.2619349544460977,opinion,claim
+3415985588,someone discovered a report mentioning that windshield wipers were invented in 1905,1344.0,138.0,verified,1.0,0.020256499333909717,opinion,claim
+3236783703,"someone learned  on social media a claim that your heart beats 100,000 times a day",913.0,258.0,not verified,2.0,0.08506396052241794,opinion,claim
+2908612287,i learned  on an internet forum a claim that yellowstone national park is home to a supervolcano,10645.0,52.0,not verified,1.0,0.260724258009994,opinion,claim
+7322688501,a colleague learned  on social media a claim that bathwater stays warmer for a longer duration with bubbles,7974.0,997.0,not verified,49.0,0.3826403675991291,opinion,claim
+6696370841,someone read  in the news a claim that dolphins are mammals,8291.0,571.0,not verified,8.0,0.25029625810886713,opinion,claim
+7404203760,i read  on a website a claim that the netherlands is home to the population of tallest humans on earth,9119.0,957.0,not verified,35.0,0.38006885753287367,opinion,claim
+4558325635,a friend discovered on tv a claim that the harmonica is the best selling musical instrument,4371.0,121.0,not verified,8.0,0.13492905706171932,opinion,claim
+9180359135,a friend discovered on the news that a modern formula 1 racing car can drive upside down in a tunnel at 120mph,1357.0,527.0,not verified,2.0,0.0999217187055721,opinion,claim
+2851554305,someone read  on an internet forum a claim that wild boars wash their food,221.0,7.0,not verified,2.0,0.07090472528044445,opinion,claim
+3787174134,"i read  on social media a claim that a single lightning bolt has enough energy to toast 100,000 slices of bread",7608.0,776.0,not verified,2.0,0.23059175675473254,opinion,claim
+6400596572,someone learned  from the news that there are about 582 million entrepreneurs in the world,10181.0,7.0,not verified,56.0,0.39655600120942536,opinion,claim
+5881577460,a friend discovered on tv that apple seeds contain cyanide,7746.0,2459.0,not verified,4.0,0.3703734737401745,opinion,claim
+2527600220,a colleague learned  on a website that new elements have been discovered outside the periodic table,2899.0,1066.0,not verified,14.0,0.16522136503072882,opinion,claim
+7001082137,a colleague read an article mentioning that 4 of the top 10 highest paid atheletes in the world are players in the american national basketball assocation (nba),1354.0,317.0,not verified,9.0,0.09812560587503927,opinion,claim
+2727382715,a friend reported someone discovered that redwoods are the tallest trees,4541.0,49.0,not verified,23.0,0.16094312043145187,opinion,claim
+9771287450,a colleague read  online a claim that we will all fly with individual jetpacks by 2032,4968.0,1258.0,not verified,36.0,0.27578789264019077,opinion,claim
+3169605331,"i read  in the media that 99% of individuals in denmark, ireland and the united arab emirates have internet access",5921.0,2097.0,not verified,23.0,0.33102681806268375,opinion,claim
+7092495234,a colleague told them the media revealed alaska is the only u.s. state whose name can be typed on a single row on the american standard keyboard,5329.0,1018.0,not verified,30.0,0.2528043208274722,opinion,claim
+6524866567,a friend read a study mentioning that dragonflies can see in all directions at the same time,1130.0,23.0,not verified,1.0,0.08068680332582878,opinion,claim
+8689991968,a colleague told them the media revealed only one-fourth of the sahara desert is sandy,5544.0,1633.0,not verified,31.0,0.3027266077825176,opinion,claim
+2782287561,someone learned  from the media a claim that the longest possible train journey in the world is from portugal to singapore,6451.0,1022.0,not verified,41.0,0.315511656947436,opinion,claim
+4338402377,"a colleague learned  in a discussion board a claim that an average human child's developing body has over 300 bones, but by adulthood they'll have 206",4252.0,186.0,not verified,10.0,0.1408052259768321,opinion,claim
+9834592714,someone discovered on the news that more people speak english as their second language than those who use it as their primary language,681.0,93.0,not verified,1.0,0.07712584203252515,opinion,claim
+3232718033,i read  on a website a claim that yellowstone national park is home to a supervolcano,5473.0,1526.0,not verified,1.0,0.22282905767838912,opinion,claim
+8858850935,the news claimed someone discovered that 170-year-old champagne was found under the baltic sea,6263.0,1967.0,not verified,21.0,0.3261480353738938,opinion,claim
+1507659254,"i learned  from the media a claim that through the seasons, a reindeer’s eyes will change color",3063.0,481.0,not verified,18.0,0.14576105445372467,opinion,claim
+2874433141,a colleague located an article mentioning that 4 of the top 10 highest paid atheletes in the world are players in the american national basketball assocation (nba),3414.0,406.0,not verified,4.0,0.1254493395017242,opinion,claim
+2015032823,someone learned  on an internet forum that austrian physicist erwin schrödinger was allergic to cats,10449.0,108.0,not verified,32.0,0.3403288840130807,opinion,claim
+4135011512,"the news mentioned someone discovered that at the first modern olympics, winners were awarded silver medals",3815.0,117.0,not verified,39.0,0.17895425466523207,opinion,claim
+4376068803,someone learned  online that marie curie is the only person with two nobel prizes in different sciences,1966.0,211.0,not verified,1.0,0.0938133973001497,opinion,claim
+7050442630,a friend read  in the media that wild boars wash their food,3940.0,50.0,not verified,22.0,0.14797050904853715,opinion,claim
+3452621085,a colleague learned  in a discussion board a claim that jupiter has the most moons,9287.0,940.0,not verified,1.0,0.28363802066751975,opinion,claim
+6077624073,a colleague read  in a discussion board a claim that human eyeballs do not grow or change their size as they age,2741.0,322.0,not verified,10.0,0.12197267692257163,opinion,claim
+3834588489,a friend learned  in a discussion board a claim that one strand of hair can hold up to 3 ounces of weight,1644.0,652.0,not verified,1.0,0.10689452433269397,opinion,claim
+7747090868,a friend read  on an internet forum a claim that melting glaciers make fizzy noises,7655.0,488.0,not verified,52.0,0.3393028624435448,opinion,claim
+8219438807,a friend read  on social media a claim that most car horns honk in the key of f,3455.0,179.0,not verified,33.0,0.1639659766438405,opinion,claim
+6657743803,a colleague discovered an article mentioning that it snows in the sahara desert,4562.0,425.0,not verified,13.0,0.1608670465144697,opinion,claim
+9494066704,a colleague learned  from the media that ketchup leaves the bottle at a measured speed of 25 miles per year,10791.0,1221.0,not verified,6.0,0.3684312860266572,opinion,claim
+5053869926,i learned  on an internet forum that may 22nd is the least common birth date,4299.0,1439.0,not verified,17.0,0.22436338832583358,opinion,claim
+9578419734,a colleague discovered on the radio that the roar of a lion can be heard up to 5 miles away,5990.0,1497.0,not verified,18.0,0.2740757040091325,opinion,claim
+1662202731,i read  on social media a claim that the continental tectonic plates move at the same rate that fingernails grow,5975.0,1389.0,not verified,1.0,0.22673209497057722,opinion,claim
+1733542674,the news reported someone revealed that bananas get their curved shape by growing towards the sun,7075.0,445.0,verified,38.0,0.08488237395005582,opinion,claim
+9639176242,a friend read  in a discussion board that 5 dwarf planets are recognized in the solar system,1984.0,162.0,not verified,4.0,0.09691141099726586,opinion,claim
+5231553201,someone read  in a discussion board a claim that people are born with only 2 natural fears: the fear of falling and the fear of loud sounds,7297.0,1545.0,not verified,37.0,0.3728069664837408,opinion,claim
+9855199211,i learned  from the media a claim that india’s trains transport roughly 23 million passengers each day,171.0,1.0,not verified,1.0,0.0682674317668781,opinion,claim
+9742816828,a friend learned  on social media a claim that sound actually travels in space,1951.0,194.0,not verified,13.0,0.10656186401936185,opinion,claim
+3832200105,"i discovered a story mentioning that american industrialist andrew carnegie had a net worth of $475 million usd, worth over $300 billion usd today",3682.0,1383.0,not verified,16.0,0.20079342164997493,opinion,claim
+2251086285,"a friend discovered on the radio a claim that the oldest surviving song is around 3,500 years old",9953.0,1791.0,not verified,2.0,0.3840672645216181,opinion,claim
+8041165009,i learned  from the media a claim that the rubik's cube is the best-selling product of all time,2549.0,93.0,not verified,15.0,0.11640782829666085,opinion,claim
+1527793539,a colleague learned  from the news that the insect population of the world is 1 billion times more than the world population,3155.0,430.0,not verified,18.0,0.1450321732350357,opinion,claim
+1258889837,a colleague learned  on an internet forum that the tallest tower of cupcakes ever made was over 35 feet,8052.0,295.0,not verified,24.0,0.26058029083597545,opinion,claim
+3431533202,a colleague read  on an internet forum that mars has running water,3134.0,1188.0,not verified,0.0,0.1495941010712567,opinion,claim
+4928968654,i learned  on a website that the roar of a lion can be heard up to 5 miles away,5619.0,1129.0,not verified,3.0,0.2053429286634102,opinion,claim
+5578803439,i told them an expert discovered that a banana is technically a berry,7039.0,1567.0,not verified,7.0,0.2831877428501002,opinion,claim
+6335978320,"someone read a report mentioning that about once a year, an asteroid the size of a car enters earth’s atmosphere",483.0,56.0,not verified,2.0,0.07350960419926089,opinion,claim
+4665989755,a colleague learned  on social media that baby octopuses are the size of a flea,2192.0,847.0,not verified,1.0,0.12049102649029031,opinion,claim
+6950453086,a colleague discovered an article claiming that humans physically cannot hum while holding your nose,2745.0,1010.0,not verified,0.0,0.13540577599758685,opinion,claim
+7626414059,i read  on social media a claim that typing keyboards were previously arranged alphabetically,3050.0,1074.0,not verified,4.0,0.1490265064340519,opinion,claim
+6521319222,a friend learned  from the news a claim that you can fit about 400 grapevines in one acre of land,1508.0,328.0,not verified,4.0,0.09501865702933388,opinion,claim
+2298149482,i learned  from the media that the eye of an ostrich is bigger than its brain,407.0,109.0,not verified,0.0,0.07396060898867485,opinion,claim
+6209275847,a friend learned  in the media that sputnik was the first artificial satellite in space,581.0,162.0,not verified,0.0,0.07782372905823554,opinion,claim
+9060673536,a colleague read  in the media that the average car contains over 30000 unique parts,715.0,165.0,not verified,6.0,0.0837330321540869,opinion,claim
+4115161086,someone discovered on the radio a claim that humans will live on mars by 2035,4271.0,735.0,not verified,5.0,0.15796715076934742,opinion,claim
+7202364891,a friend learned  on an internet forum a claim that people don’t sneeze in their sleep,2422.0,907.0,not verified,12.0,0.1430320776262507,opinion,claim
+7549499400,a friend read  in a discussion board that children are born less frequently on saturdays,3832.0,769.0,not verified,21.0,0.18090887317253956,opinion,claim
+9253344279,i read  on an internet forum that the largest living thing on earth is a tree,4216.0,111.0,not verified,4.0,0.12717703338326192,opinion,claim
+5490470652,i discovered on the news a claim that humans are more likely to have a weird or scary dream when sleeping on their stomach,2774.0,305.0,not verified,9.0,0.11981893522447229,opinion,claim
+7941951506,someone read  in the media a claim that some ants can lift up to 20 times their own body weight,2630.0,385.0,not verified,11.0,0.1242051460100515,opinion,claim
+2676977039,a colleague discovered on the radio that australia has a bright pink lake,5807.0,811.0,not verified,48.0,0.2970999813371501,opinion,claim
+3378503171,someone discovered a report claiming that triskaidekaphobia is the fear of the number 13,5054.0,1763.0,not verified,17.0,0.26328646409844825,opinion,claim
+5013532299,i told them an expert revealed that cold water is just as cleansing as hot water,4132.0,896.0,not verified,22.0,0.19564198036464586,opinion,claim
+7083982419,i learned  online that the longest possible train journey in the world is from portugal to singapore,2044.0,710.0,not verified,2.0,0.11451187154142273,opinion,claim
+4131812098,a colleague read  on a website a claim that the longest possible train journey in the world is from portugal to singapore,8250.0,1099.0,not verified,14.0,0.30130930669478995,opinion,claim
+8277258193,i learned  on an internet forum that we will all fly with individual jetpacks by 2032,1208.0,128.0,not verified,1.0,0.08379287646576528,opinion,claim
+9941118844,a colleague read  in the news that the sound of knuckles cracking is actually gasses that are released when pressure is put on them,2136.0,115.0,not verified,3.0,0.0967558609715512,opinion,claim
+5346297883,a colleague read  in a discussion board a claim that there is a world championship for throwing mobile phones,2543.0,119.0,not verified,12.0,0.11326011163776462,opinion,claim
+6745378976,a friend told me someone discovered that kite flying is a professional sport in thailand.,516.0,33.0,not verified,4.0,0.07496694241249158,opinion,claim
+8434948274,a friend read  in a discussion board that canada has the most lakes in the world,4768.0,819.0,not verified,69.0,0.315486434858663,opinion,claim
+4954914347,a friend discovered on the radio that there are more than 24 time zones around the world,5666.0,1570.0,not verified,6.0,0.2404837828745906,opinion,claim
+4121913167,someone learned  on a website a claim that 1 in 3 people have never used the internet,2937.0,134.0,not verified,5.0,0.11074847030315726,opinion,claim
+6440313577,someone learned  on a website that the insect population of the world is 1 billion times more than the world population,730.0,164.0,not verified,6.0,0.08387425413403238,opinion,claim
+9999160062,a colleague discovered on the news a claim that there are currently over 300 cruise ships operating around the world,2649.0,725.0,not verified,5.0,0.12768406088349926,opinion,claim
+2517311003,a friend read a study mentioning that bubble wrap was originally designed to be used as wallpaper,3543.0,374.0,not verified,29.0,0.16495754951712516,opinion,claim
+5508356976,a friend learned  on an internet forum that making emotional facial expressions can prompt humans to have those emotions,3214.0,655.0,not verified,19.0,0.15653319333336313,opinion,claim
+4650031606,i learned  on a website that a full jumbo jet tank has enough fuel to drive a car around the world four times,4881.0,1271.0,not verified,62.0,0.34768473349206075,opinion,claim
+2515930823,i encountered a story claiming that it would take a 50 petabyte drive to store every written work ever created,6551.0,791.0,not verified,0.0,0.20085617943932166,opinion,claim
+9819478064,a colleague read  online a claim that half of retail purchases are now made through a mobile device,1058.0,19.0,not verified,5.0,0.08368332968124204,opinion,claim
+3299417406,a friend claimed someone revealed that flossing your teeth improves memory,6509.0,326.0,not verified,6.0,0.18633369684916756,opinion,claim
+5704651071,i read  on a website a claim that captive ravens can speak better than parrots,1376.0,170.0,not verified,2.0,0.08795186723020132,opinion,claim
+2769804244,someone discovered on tv a claim that the chinese began to document halley’s comet in 240 b.c.,3091.0,443.0,not verified,24.0,0.15214374339483527,opinion,claim
+6629442264,a friend reported someone revealed that millions of trees are estimated to be planted by squirrels that forgot their buried nuts,4930.0,1357.0,not verified,14.0,0.224976350291475,opinion,claim
+1529961784,a colleague learned  online a claim that pluto could theoretically sustain life,3504.0,820.0,not verified,0.0,0.1399148821859506,opinion,claim
+5281935301,a colleague read  in a discussion board that neptune radiates more heat than it gets from the sun,759.0,125.0,not verified,1.0,0.07878303806258657,opinion,claim
+6977139495,a colleague read  on a website that american basketball legend wilt chamberlain never fouled out of a game,4753.0,1551.0,not verified,48.0,0.3190934865333822,opinion,claim
+5774304146,i read a story claiming that typing keyboards were previously arranged alphabetically,6633.0,2096.0,not verified,6.0,0.30679039332398494,opinion,claim
+9003755728,a friend read a study mentioning that bees can fly higher than mount everest,2780.0,262.0,not verified,32.0,0.14933922288741597,opinion,claim
+8535624405,i learned  on social media that there are fewer stars in the sky than there are trees on earth,6680.0,2439.0,not verified,1.0,0.3229783986165935,opinion,claim
+3760732724,someone read  on an internet forum that apple seeds contain cyanide,2810.0,340.0,not verified,46.0,0.18342515127456338,opinion,claim
+1712882974,"a friend shared with a friend that starting in 1990, american basketball player michael jordan and the chicago bulls never had a three-game losing streak for eight years",1219.0,171.0,not verified,1.0,0.08516010127583318,opinion,claim
+5967474077,i read  in the news a claim that no two tongue prints are alike,2239.0,764.0,not verified,2.0,0.11866717838993157,opinion,claim
+2436017303,a colleague read  in the news a claim that the chinese began to document halley’s comet in 240 b.c.,7291.0,522.0,not verified,39.0,0.29457349562692536,opinion,claim
+8808571256,a colleague learned  from the news that a blue whale's heartbeat can be heard from two miles away,4673.0,1730.0,not verified,2.0,0.21634098848098904,opinion,claim
+7026432039,the news reported someone discovered that a single day on venus takes 243 earth days,448.0,44.0,not verified,4.0,0.0769751542250946,opinion,claim
+2979382059,the news told me someone discovered that over 60% of the world's population has access to the internet,1714.0,391.0,not verified,21.0,0.1216740846247163,opinion,claim
+7918700876,i discovered on tv a claim that australia has the most number of venomous snakes worldwide,4520.0,906.0,not verified,59.0,0.28915523574590407,opinion,claim
+5633191335,a friend read  on an internet forum a claim that armadillos have bulletproof shells,381.0,48.0,not verified,3.0,0.07486307467258779,opinion,claim
+6955828431,a friend learned  on social media that violins are constructed from 70 individual wooden pieces,3356.0,402.0,not verified,8.0,0.13147855361158511,opinion,claim
+4934803527,i read  in a discussion board that the total number of multinational companies investing in green initiatives has increased by 35% since 2020,2989.0,875.0,not verified,11.0,0.1498059088946495,opinion,claim
+6829202492,a friend learned  from the media a claim that technicolored squirrels roam the lands of southern india,4174.0,672.0,not verified,1.0,0.14606355681443473,opinion,claim
