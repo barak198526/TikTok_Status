@@ -1,0 +1,6 @@
+streamlit      # Create the user interface.
+pandas         # Organize user inputs into a table.
+joblib         # Load the saved model.
+scikit-learn   # Run the trained model.
+numpy          # Perform numerical calculations.
+scipy          # Support mathematical operations.
